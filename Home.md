@@ -1,10 +1,9 @@
 Welcome to the L2Game wiki!
 
-What is the game: Stellar, is an endless runner type game where you are in a space ship(grey square) trying to maneuver around asteroids(green, yellow, red, purple squares) flying towards you on a horizontal axis.
+What is the game: Solid Knight, is an endless hack and slash type game where you kill enemies coming at you.
 
-How do you win / loose: the objective is to accumulate points after enemies hit the back edge of the screen and try to achieve a higher score by surviving longer and you lose by hitting an asteroid(green, yellow, red, purple squares) which ends the game and displays a death screen with the player's name and score.
+How do you win / loose: the objective is to accumulate points by killing enemies that you hit with your sword.
 
-Note: score changed to increase after enemies hit the edge instead of originally, after each second passing as it was easier to implement. Note: changed to give player three lives instead of one, as it would make the game more fair. Note: changed again to give player one life instead of three as it was found too complicated to code.
 
 Variables
 
