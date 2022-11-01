@@ -2,7 +2,7 @@ Welcome to the L2Game wiki!
 
 What is the game: Solid Knight, is an endless hack and slash type game where you kill enemies coming at you.
 
-How do you win / loose: the objective is to accumulate points by killing enemies that you hit with your sword.
+How do you win / loose: the objective is to accumulate as many points as you can by killing enemies that you hit with your sword. You lose by getting hit by the enemies
 
 
 Variables
