@@ -1,6 +1,6 @@
 Welcome to the L2Game wiki!
 
-What is the game: Solid Knight, is a boss fight, hack and slash type game where you fight a boss which runs across the screen, with other enemies around aswell. The game is based in a grassy grove area.
+What is the game: Solid Knight, is a boss fight, hack and slash type game where you fight a boss which runs across the screen on a horizontal axis, with other enemies around aswell. The game is based in a grassy grove area.
 
 How do you win / loose: the objective of the game is to defeat a boss called the Mosscharger by depleting its HP by hitting it with your sword, the harder the difficulty, the more HP it has. There are also smaller peon enemies running around, the number of these enemies increases the harder the difficulty. You lose by getting hit by the boss, or the smaller peon enemies. when the bosses HP is brought down to 0 you win.
 
