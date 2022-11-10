@@ -8,9 +8,13 @@ NOTE: game objective was changed from winning by accumulating points by killing 
 NOTE: enemies can no longer be hit, and are purely an obstacle
 
 controls:
+
 a key: move left
+
 d key: move right
+
 spacebar: jump
+
 backspace: swing sword
 
 Variables:
