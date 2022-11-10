@@ -15,9 +15,55 @@ backspace: swing sword
 
 Variables:
 
-playerXpos, playerYpos, playerSize(Const)
+playerXsource 
+playerYsource 
+playerXpos 
+playerYpos 
 
-playerXspeed, playerYspeed
+
+playerXspeed 
+playerYspeed 
+PLAYER_SIZE 
+
+swordXpos 
+swordYpos 
+SWORD_WIDTH 
+SWORD_HEIGHT 
+
+enemyXpos 
+enemyYpos 
+ENEMY_WIDTH 
+ENEMY_HEIGHT 
+enemyXspeed
+
+bossXpos
+bossYpos
+BOSS_WIDTH
+BOSS_HEIGHT
+bossXspeed
+
+dKeyPressed 
+aKeyPressed 
+spaceKeyPressed 
+backspaceKeyPressed 
+
+
+background1 
+        
+
+gameover
+
+gamewin 
+
+enemy 
+
+boss
+
+sword
+
+difficulty
+
+pass
 
 gameRun = true // this is for running game and game over
 
@@ -29,15 +75,26 @@ Object
 
 enemy
 
-Enemy variables
+color
 
-enemyXpos,enemyYpos,
+bosshp
 
-enemySize,enemyXspeed
+bosshpd
 
-,enemyYspeed
 
-Events
+Consts:
+
+PLAYER_WIDTH
+
+PLAYER_HEIGHT
+
+D_KEY
+A_KEY
+SPACE_KEY 
+BACKSPACE_KEY 
+
+
+Events:
 
 Keydown // runs keyPressed function
 
