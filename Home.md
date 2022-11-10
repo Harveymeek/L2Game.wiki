@@ -7,8 +7,13 @@ How do you win / loose: the objective of the game is to defeat a boss called the
 NOTE: game objective was changed from winning by accumulating points by killing enemies, to winning by killing a boss by depleting its pool of HP
 NOTE: enemies can no longer be hit, and are purely an obstacle
 
+controls:
+a key: move left
+d key: move right
+spacebar: jump
+backspace: swing sword
 
-Variables
+Variables:
 
 playerXpos, playerYpos, playerSize(Const)
 
@@ -38,7 +43,7 @@ Keydown // runs keyPressed function
 
 Keyup // runs keyPressed function
 
-Functions
+Functions:
 
 Mainloop // runs 60times per second basic runs game
 
@@ -74,9 +79,13 @@ moveEnemies
 
 // if touching player then set gameRun to false
 
-colorRect
+colorText
 
-// draws rectangle gets x,y,w,h, color
+// draws text gets msg,x,y,f,c,
+
+drawImg 
+
+// draws imgs on canvas gets src,x,y,w,h
 
 Describing 2 relevant implications:
 
