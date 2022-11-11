@@ -73,19 +73,16 @@ pass
 
 gameRun = true // this is for running game and game over
 
-Array
-
-Enemies (hold multiple objects for enemy info)
-
-Object
-
-enemy
 
 color
 
 bosshp
 
 bosshpd
+
+Array:
+
+PLAYER_SPRITES array // stores sprites on sprite sheet, playerXsource playerYsource
 
 
 Consts:
@@ -122,17 +119,9 @@ Then change playerXpos by playerXspeed
 
 // same applies for vertrical movement by playerYpos and player Yspeed changes needed
 
-makeEnemy
 
-// get all enemy variables
 
-// create enemy object that holds variables
-
-// push enemy object into enemies array
-
-drawEnemies
-
-//forEach loop through enemies array and draw using colorRect function
+spriteAnimation
 
 moveEnemies
 
