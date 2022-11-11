@@ -159,4 +159,7 @@ When building the program the initial planning helped set the larger targets / n
 
 The version control was helpful as I did lose some of my code somehow but that part was in an older version so I was able to go back and get it and incorporate it back into the current file.
 
+reference used for spritesheet animation:
+https://www.youtube.com/watch?v=SUPG3Yrtnxw&list=PLac47Xzi2DZ4Dss037nILwemdUXjHt-DQ&index=9
+
 [ Add a custom footer](https://github.com/Harveymeek/L1Game/wiki/_new?wiki%5Bname%5D=_Footer)
