@@ -6,6 +6,8 @@ How do you win / loose: the objective of the game is to defeat a boss called the
 
 NOTE: game objective was changed from winning by accumulating points by killing enemies, to winning by killing a boss by depleting its pool of HP
 NOTE: enemies can no longer be hit, and are purely an obstacle
+NOTE: changed enemies to be only one, as testing the game found a single enemy to be better for the gameplay
+NOTE: changed the number of enemies scaling by difficulty to enemy speed as from testing it was found that it would make for a better user experience
 
 controls:
 
